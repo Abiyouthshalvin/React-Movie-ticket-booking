@@ -1,0 +1,62 @@
+header {
+  height: 70px;
+}
+
+.continue_btn {
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  width: 190px;
+}
+
+.order_summary {
+  background-color: rgb(235, 235, 235);
+  margin-top: 10px;
+  margin-bottom: 10px;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.gst {
+  font-size: 12px;
+}
+.gst_price {
+  font-size: 14px;
+}
+
+.total {
+  background-color: rgb(244, 244, 207);
+  padding: 10px;
+  border-radius: 6px;
+}
+.amount {
+  font-size: 12px;
+}
+
+@media (max-width: 992px) {
+  .order_summary {
+    width: 100%;
+    margin-top: 20px;
+  }
+}
+
+@media (max-width: 576px) {
+  section {
+    padding: 10px;
+  }
+  .continue_btn {
+    width: 100%;
+    margin: 10px 0;
+  }
+  .accordion-body input {
+    width: 100%;
+    margin-bottom: 10px;
+    display: block;
+  }
+  .ticket h4 {
+    font-size: 16px;
+  }
+  .ticket span {
+    font-size: 14px;
+  }
+}
